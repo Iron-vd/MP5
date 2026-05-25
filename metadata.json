@@ -1,0 +1,6 @@
+{
+  "name": "Crowmark Compliance Group",
+  "description": "Plateforme digitale premium de Crowmark Compliance Group dirigé par Mr PHILIPPE MUMBA PM5 pour la conformité et la gouvernance d'excellence en RDC",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #141414;
+  --color-gold: #D4AF37;
+  --color-gold-hover: #F4D06F;
+  --color-navy-dark: #0B0B0B;
+  --color-navy-light: #1A1A1A;
+  --color-sand: #0B0B0B;
+  --color-antique: #141414;
+  --color-charcoal: #F5F5F5;
+}
+
+/* PM5 premium luxury global dark mode mapping */
+body {
+  font-family: var(--font-sans);
+  background-color: #0B0B0B !important;
+  color: #F5F5F5 !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Target all major layout elements directly in CSS for flawless conversion */
+h1, h2, h3, h4, .font-serif-display {
+  font-family: var(--font-serif);
+}
+
+/* Force dark backgrounds on typically light sections */
+.bg-white,
+.bg-gray-50,
+.bg-slate-50,
+.bg-slate-100,
+.bg-gray-100,
+.bg-[#FAF8F5],
+.bg-[#FAF9F5],
+.bg-[#FCFAF6],
+.bg-[#F4EFEA],
+.bg-[#F3EFE9] {
+  background-color: #141414 !important;
+}
+
+/* Target any simulation banners & note banners */
+div[class*="bg-[#FAF8F5]"],
+div[class*="bg-[#f2ece0]"],
+div[class*="bg-[#F3EFE9]"] {
+  background-color: #1a1a1a !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Navigation items hover & action styles */
+.text-gray-900,
+.text-gray-800,
+.text-[#0B1E36],
+.text-[#2d3139] {
+  color: #F5F5F5 !important;
+}
+
+.text-gray-600,
+.text-gray-500,
+.text-slate-500,
+.text-gray-400 {
+  color: #A1A1AA !important; /* Soft Tailwind Zinc for high readability */
+}
+
+/* Custom cards refinement with subtle gold glow */
+.rounded-lg, .rounded-xl, .rounded-2xl {
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Add light gold border tint to focus nodes and hover elements */
+.group:hover .rounded-lg,
+.group:hover .rounded-xl,
+.group:hover .rounded-2xl,
+.hover\:border-\[\#C9A84C\]:hover,
+.hover\:border-gold:hover {
+  border-color: rgba(212, 175, 55, 0.4) !important;
+  box-shadow: 0 4px 20px -5px rgba(212, 175, 55, 0.15) !important;
+}
+
+/* Blue/Navy container conversion */
+.bg-\[\#1B3A6B\],
+.bg-\[\#12284C\],
+.bg-\[\#0a111e\],
+.bg-gradient-to-r[class*="from-[#1B3A6B]"],
+.bg-gradient-to-br[class*="from-[#1B3A6B]"] {
+  background: #141414 !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Overriding hardcoded primary blue texts */
+.text-\[\#1B3A6B\],
+.text-[#1B3A6B],
+.text-[#0B1E36] {
+  color: #D4AF37 !important;
+}
+
+/* Gold badges & texts */
+.text-[#C5A85C],
+.text-[#C9A84C] {
+  color: #D4AF37 !important;
+}
+
+.bg-[#C9A84C]/5,
+.bg-[#1B3A6B]/5,
+.bg-amber-100 {
+  background-color: rgba(212, 175, 55, 0.1) !important;
+  color: #F4D06F !important;
+  border: 1px solid rgba(212, 175, 55, 0.2) !important;
+}
+
+/* Form controls and input parameters */
+input, textarea, select {
+  background-color: #0B0B0B !important;
+  color: #F5F5F5 !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #D4AF37 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Interactive elements buttons & transitions */
+button {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom drop-down popovers role selector and notification drawer */
+#role-switcher-panel,
+#notif-popover-panel {
+  background-color: #141414 !important;
+  color: #F5F5F5 !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Scrollbars styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Subtle luxury animations */
+.transition-luxury {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stamp-validation {
+  border: 3px double #D4AF37 !important;
+  color: #F4D06F !important;
+  background-color: rgba(20, 20, 20, 0.9) !important;
+  transform: rotate(-12deg);
+  font-family: var(--font-serif);
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
