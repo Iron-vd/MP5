@@ -38,6 +38,29 @@ git push -u origin main
 
 ---
 
+## Option 2bis: Déploiement GitHub Pages automatisé avec GitHub Actions
+
+Si vous souhaitez que l'app soit publiée automatiquement après chaque `git push`, utilisez un workflow GitHub Actions.
+
+1. Créez un dépôt GitHub vide : `https://github.com/new`
+2. Ajoutez le remote et poussez la branche locale :
+
+```bash
+git remote add origin https://github.com/VotreNom/MP5.git
+git branch -M main
+git push -u origin main
+```
+
+3. Assurez-vous que le fichier `.github/workflows/deploy.yml` est présent dans le projet.
+4. Dans les paramètres GitHub du dépôt, allez dans `Settings → Pages` et choisissez `gh-pages` comme branche de publication.
+5. Après le push, le workflow construira l'application et publiera le dossier `dist` sur la branche `gh-pages`.
+
+Le site sera ensuite accessible à l'URL :
+
+- `https://VotreNom.github.io/MP5/`
+
+---
+
 ## Option 3: Utiliser GitHub Web (Plus lent)
 
 1. **Créer un nouveau repository** sur https://github.com/new
